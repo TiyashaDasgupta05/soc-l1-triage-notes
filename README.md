@@ -12,7 +12,7 @@ Each case is investigated without a walkthrough and documented like an L1 ticket
 ## Cases
 | Case | Alert | Verdict | Severity |
 |---|---|---|---|
-| 001 | TBD | TBD | TBD |
+| [001](case-001-phishing-equation-editor.md) | Phishing / Equation Editor Exploit | True Positive | High |
 
 ## Case Format
 Alert, affected entity, evidence, verdict, action taken, lesson learned.
