@@ -14,6 +14,7 @@ Each case is investigated without a walkthrough and documented like an L1 ticket
 |---|---|---|---|---|
 | [001](case-001-phishing-equation-editor.md) | Phishing | Equation Editor Exploit | True Positive | High |
 | [002](case-002-phishing-internal-to-internal.md) | Phishing | Internal to Internal | False Positive | Medium |
+| [003](case-003-password-stealer-detected.md)| Malware | Password Stealer Detected | True Positive | Medium |
 
 ## Case Format
 Alert, affected entity, evidence, verdict, action taken, lesson learned.
